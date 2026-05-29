@@ -78,11 +78,6 @@ Free inodes: 637
 OK
 > exit
 ```
-
-> → Add your terminal screenshots to the `/screenshots` folder
->
-> ![App screenshot](screenshots/main.png)
-
 ---
 
 ## Getting Started
