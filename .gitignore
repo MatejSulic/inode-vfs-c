@@ -1,0 +1,18 @@
+# Build output
+build/
+
+# Docs (assignment PDF and local documentation)
+docs/
+
+# Disk images created during testing
+*.img
+
+# CMake user files
+CMakeUserPresets.json
+.cmake/
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
